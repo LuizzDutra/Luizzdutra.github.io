@@ -23,8 +23,9 @@
                 <p>Information Systems - UFRPE</p>
                 <p class="desc">
                     I'm a Information Systems student at UFRPE, passionate about technology and software development.<br>
-                    Currently, looking for internship opportunities to apply my skills and learn more in a professional environment.<br>
-                    I'm familiar with backend development using <b>Django</b> and <b>FastAPI</b>, and have knowledge in frontend using <b>React</b> and <b>Flutter</b>.<br>
+                    Currently, working at V-LAB as a scholarship recipient on an innovation project as a backend developer.<br>
+                    I'm familiar with backend development using <b>FastAPI</b>, and have knowledge in frontend using <b>React</b> and <b>Flutter</b>.<br>
+                    I also build orchestration systems and sandboxes for AI agents.<br>
                     Here you can find some of my projects and more details about them.<br>
                 </p>
             </div>
@@ -46,10 +47,13 @@
                       </ul>
                   </div>
                   <p>
-                    An application for creating tasks and defining numerical goals to be achieved.<br>
-                    Backend using OAuth2 with JWT tokens for authentication, and the SQLModel library as the ORM for interacting with the database.<br>
-                    The frontend was made with React and Tailwind for the styling.
+                      A web app for managing tasks with measurable goals.
                   </p>
+                  <ul>
+                      <li><strong>Tasks and goals:</strong> Create tasks and set a numerical target for each one.</li>
+                      <li><strong>Authentication:</strong> The FastAPI backend uses OAuth2 with JWTs to authenticate users.</li>
+                      <li><strong>Data and interface:</strong> SQLModel maps backend models to the database. The frontend uses React and Tailwind CSS.</li>
+                  </ul>
                   <a href="https://tasks-nwoh.onrender.com/" target="_blank"><button>Deployed application</button></a>
                   <a href="https://github.com/LuizzDutra/Tasks" target="_blank"><button>Github Repository</button></a>
               </div>
@@ -71,29 +75,40 @@
                       </ul>
                   </div>
                   <p>
-                      Mobile Business APP in Flutter.<br>
-                      With mutiple features, such as: SWOT analysis, Business plan, 
-                      Financial goals and User Authentication.
+                      A Flutter app for business planning and management.
                   </p>
+                  <ul>
+                      <li><strong>Business planning:</strong> Create a business plan and document clients, partners, activities, and resources.</li>
+                      <li><strong>Financial goals:</strong> Set targets and track progress.</li>
+                      <li><strong>SWOT analysis:</strong> Identify your business's strengths, weaknesses, opportunities, and threats.</li>
+                      <li><strong>AI assistant:</strong> Ask a Gemini-powered chatbot for business guidance.</li>
+                      <li><strong>Authentication:</strong> Sign in with a user account.</li>
+                  </ul>
                   <a href="projects/perene.html"><button>See more</button></a>
               </div>
 
               <div class="project">
-                  <h2>File uploader</h2>
+                  <h2>Niord</h2>
                   <div class="tech">
                       <ul>
-                          <li>Python</li>
-                          <li>Django</li>
-                          <li>Javascript</li>
+                          <li>Kotlin</li>
+                          <li>Jetpack Compose</li>
+                          <li>FastAPI</li>
+                          <li>PostgreSQL</li>
+                          <li>Redis</li>
+                          <li>Docker</li>
                       </ul>
                   </div>
                   <p>
-                      File Upload System.<br>
-                      Made with the intent of sharing files in a easy way beetween a mobile device 
-                      and a desktop computer on the same network.
+                      An Android app for driver safety and community support.
                   </p>
-                  <a href="https://github.com/LuizzDutra/File-Uploader" target="_blank"><button>Github Repository</button></a>
-              </div> 
+                  <ul>
+                      <li><strong>Nearby assistance:</strong> WebSockets keep clients connected and transmit location updates. When a driver requests help, Redis geospatial queries determine which users to notify within a given radius in kilometers.</li>
+                      <li><strong>Audio monitoring:</strong> Speech-to-text transcribes audio, and a DistilBERT model trained to recognize signs of danger classifies the transcripts. If the model flags danger, the app sends a message to the driver's preselected contacts.</li>
+                      <li><strong>Quick-access overlay:</strong> Drivers can call the police or an ambulance, request nearby help after a crash or send a robbery alert (both with their location), and share their location with preselected contacts.</li>
+                  </ul>
+                  <a href="https://github.com/lpauloaraujo/Niord" target="_blank" rel="noopener noreferrer"><button>GitHub Repository</button></a>
+              </div>
           </div>
         </section>
 
